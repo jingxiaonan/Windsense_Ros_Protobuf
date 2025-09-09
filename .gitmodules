@@ -1,0 +1,8 @@
+[submodule "host-tools"]
+	path = host-tools
+	url = https://github.com/jingxiaonan/Ros_Embedded_Protobuf.git
+	branch = main
+[submodule "embedded-fw"]
+	path = embedded-fw
+	url = https://github.com/jingxiaonan/Ms4525do_Arduino.git
+	branch = main
